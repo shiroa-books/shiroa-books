@@ -40,3 +40,6 @@
 [submodule "books/the-hitchhikers-guide-to-logical-verification"]
 	path = books/the-hitchhikers-guide-to-logical-verification
 	url = git@github.com:shiroa-books/the-hitchhikers-guide-to-logical-verification.git
+[submodule "books/the-hitchhikers-guide-to-logical-verification-zh"]
+	path = books/the-hitchhikers-guide-to-logical-verification-zh
+	url = git@github.com:shiroa-books/the-hitchhikers-guide-to-logical-verification-zh.git
