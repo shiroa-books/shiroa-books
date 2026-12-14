@@ -1,0 +1,13 @@
+title,output_dir,upstream_repo,upstream_dir,entrypoint,format,convertor,status
+Functional Programming in Lean,books/functional-programming-in-lean/,https://github.com/leanprover/fp-lean,upstream/fp-lean,upstream/fp-lean/book,verso,verso2shiroa,completed
+Theorem Proving in Lean 4,books/theorem-proving-in-lean4/,https://github.com/leanprover/theorem_proving_in_lean4,upstream/theorem_proving_in_lean4,upstream/theorem_proving_in_lean4/book,verso,verso2shiroa,completed
+The Lean Language Reference,books/the-lean-language-reference/,https://github.com/leanprover/reference-manual,upstream/reference-manual,upstream/reference-manual,verso,verso2shiroa,completed
+Functional Programming in Lean（中文版）,books/functional-programming-in-lean-zh/,https://github.com/Lean-zh/fp-lean-zh,upstream/fp-lean-zh,upstream/fp-lean-zh/book,verso,verso2shiroa,completed
+Theorem Proving in Lean 4（中文版）,books/theorem-proving-in-lean4-zh/,https://github.com/Lean-zh/tp-lean-zh,upstream/tp-lean-zh,upstream/tp-lean-zh/book,verso,verso2shiroa,completed
+Mathematics in Lean,books/mathematics-in-lean/,https://github.com/avigad/mathematics_in_lean_source,upstream/mathematics_in_lean_source,upstream/mathematics_in_lean_source/source,sphinx,sphinx2shiroa,completed
+Mathematics in Lean（中文版）,books/mathematics-in-lean-zh/,https://github.com/Lean-zh/math-in-lean-zh,upstream/math-in-lean-zh,upstream/math-in-lean-zh/source,sphinx,sphinx2shiroa,completed
+The Mechanics of Proof,books/the-mechanics-of-proof/,https://github.com/hrmacbeth/math2001,upstream/math2001,upstream/math2001/html/_sources,sphinx,TBD,pending
+Metaprogramming in Lean 4,books/metaprogramming-in-lean4/,https://github.com/leanprover-community/lean4-metaprogramming-book,upstream/lean4-metaprogramming-book,upstream/lean4-metaprogramming-book/md,mdbook,TBD,pending
+Metaprogramming in Lean 4（中文版）,books/metaprogramming-in-lean4-zh/,https://github.com/Lean-zh/mp-lean-zh,upstream/mp-lean-zh,upstream/mp-lean-zh/md,mdbook,TBD,pending
+The Hitchhiker's Guide to Logical Verification,books/the-hitchhikers-guide-to-logical-verification/,https://github.com/lean-forward/logical_verification_2026,upstream/logical_verification_2026,upstream/logical_verification_2026/hitchhikers_guide_2026_desktop.pdf,pdf-only,N/A,skipped
+The Hitchhiker's Guide to Logical Verification（中文版）,books/the-hitchhikers-guide-to-logical-verification-zh/,https://github.com/Lean-zh/LoVe-zh,upstream/LoVe-zh,upstream/LoVe-zh/逻辑验证漫游指南-2026-桌面版.pdf,pdf-only,N/A,skipped

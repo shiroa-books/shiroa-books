@@ -16,3 +16,12 @@
 [submodule "books/theorem-proving-in-lean4-zh"]
 	path = books/theorem-proving-in-lean4-zh
 	url = git@github.com:shiroa-books/theorem-proving-in-lean4-zh.git
+[submodule "convertor/sphinx2shiroa"]
+	path = convertor/sphinx2shiroa
+	url = git@github.com:shiroa-books/sphinx2shiroa.git
+[submodule "books/mathematics-in-lean"]
+	path = books/mathematics-in-lean
+	url = git@github.com:shiroa-books/mathematics-in-lean.git
+[submodule "books/mathematics-in-lean-zh"]
+	path = books/mathematics-in-lean-zh
+	url = git@github.com:shiroa-books/mathematics-in-lean-zh.git
