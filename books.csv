@@ -7,7 +7,7 @@ Theorem Proving in Lean 4（中文版）,books/theorem-proving-in-lean4-zh/,http
 Mathematics in Lean,books/mathematics-in-lean/,https://github.com/avigad/mathematics_in_lean_source,upstream/mathematics_in_lean_source,upstream/mathematics_in_lean_source/source,sphinx,sphinx2shiroa,completed
 Mathematics in Lean（中文版）,books/mathematics-in-lean-zh/,https://github.com/Lean-zh/math-in-lean-zh,upstream/math-in-lean-zh,upstream/math-in-lean-zh/source,sphinx,sphinx2shiroa,completed
 The Mechanics of Proof,books/the-mechanics-of-proof/,https://github.com/hrmacbeth/math2001,upstream/math2001,upstream/math2001/html/_sources,sphinx,TBD,pending
-Metaprogramming in Lean 4,books/metaprogramming-in-lean4/,https://github.com/leanprover-community/lean4-metaprogramming-book,upstream/lean4-metaprogramming-book,upstream/lean4-metaprogramming-book/md,mdbook,TBD,pending
-Metaprogramming in Lean 4（中文版）,books/metaprogramming-in-lean4-zh/,https://github.com/Lean-zh/mp-lean-zh,upstream/mp-lean-zh,upstream/mp-lean-zh/md,mdbook,TBD,pending
+Metaprogramming in Lean 4,books/metaprogramming-in-lean4/,https://github.com/leanprover-community/lean4-metaprogramming-book,upstream/lean4-metaprogramming-book,upstream/lean4-metaprogramming-book/md,mdbook,mdbook2shiroa,completed
+Metaprogramming in Lean 4（中文版）,books/metaprogramming-in-lean4-zh/,https://github.com/Lean-zh/mp-lean-zh,upstream/mp-lean-zh,upstream/mp-lean-zh/md,mdbook,mdbook2shiroa,completed
 The Hitchhiker's Guide to Logical Verification,books/the-hitchhikers-guide-to-logical-verification/,https://github.com/lean-forward/logical_verification_2026,upstream/logical_verification_2026,upstream/logical_verification_2026/hitchhikers_guide_2026_desktop.pdf,pdf-only,N/A,skipped
 The Hitchhiker's Guide to Logical Verification（中文版）,books/the-hitchhikers-guide-to-logical-verification-zh/,https://github.com/Lean-zh/LoVe-zh,upstream/LoVe-zh,upstream/LoVe-zh/逻辑验证漫游指南-2026-桌面版.pdf,pdf-only,N/A,skipped

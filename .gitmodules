@@ -25,3 +25,12 @@
 [submodule "books/mathematics-in-lean-zh"]
 	path = books/mathematics-in-lean-zh
 	url = git@github.com:shiroa-books/mathematics-in-lean-zh.git
+[submodule "convertor/mdbook2shiroa"]
+	path = convertor/mdbook2shiroa
+	url = git@github.com:shiroa-books/mdbook2shiroa.git
+[submodule "books/metaprogramming-in-lean4"]
+	path = books/metaprogramming-in-lean4
+	url = git@github.com:shiroa-books/metaprogramming-in-lean4.git
+[submodule "books/metaprogramming-in-lean4-zh"]
+	path = books/metaprogramming-in-lean4-zh
+	url = git@github.com:shiroa-books/metaprogramming-in-lean4-zh.git
