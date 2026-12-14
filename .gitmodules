@@ -4,3 +4,6 @@
 [submodule "books/functional-programming-in-lean"]
 	path = books/functional-programming-in-lean
 	url = git@github.com:shiroa-books/functional-programming-in-lean.git
+[submodule "books/theorem-proving-in-lean4"]
+	path = books/theorem-proving-in-lean4
+	url = git@github.com:shiroa-books/theorem-proving-in-lean4.git
