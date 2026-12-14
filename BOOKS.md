@@ -10,7 +10,7 @@
 | Theorem Proving in Lean 4 | `books/theorem-proving-in-lean4/` | `https://github.com/leanprover/theorem_proving_in_lean4` | `upstream/theorem_proving_in_lean4/book` | 已完成 |
 | The Lean Language Reference | `books/the-lean-language-reference/` | `https://github.com/leanprover/reference-manual` | `upstream/reference-manual` | 待转换 |
 | Functional Programming in Lean（中文版） | `books/functional-programming-in-lean-zh/` | `https://github.com/Lean-zh/fp-lean-zh` | `upstream/fp-lean-zh/book` | 待转换 |
-| Theorem Proving in Lean 4（中文版） | `books/theorem-proving-in-lean-4-zh/` | `https://github.com/Lean-zh/tp-lean-zh` | `upstream/tp-lean-zh/book` | 待转换 |
+| Theorem Proving in Lean 4（中文版） | `books/theorem-proving-in-lean4-zh/` | `https://github.com/Lean-zh/tp-lean-zh` | `upstream/tp-lean-zh/book` | 待转换 |
 
 ## 非 Verso 仓库（暂不纳入 `verso2shiroa`）
 
