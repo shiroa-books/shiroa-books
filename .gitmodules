@@ -34,3 +34,6 @@
 [submodule "books/metaprogramming-in-lean4-zh"]
 	path = books/metaprogramming-in-lean4-zh
 	url = git@github.com:shiroa-books/metaprogramming-in-lean4-zh.git
+[submodule "convertor/pdf2shiroa"]
+	path = convertor/pdf2shiroa
+	url = git@github.com:shiroa-books/pdf2shiroa.git
