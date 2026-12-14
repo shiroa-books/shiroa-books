@@ -37,3 +37,6 @@
 [submodule "convertor/pdf2shiroa"]
 	path = convertor/pdf2shiroa
 	url = git@github.com:shiroa-books/pdf2shiroa.git
+[submodule "books/the-hitchhikers-guide-to-logical-verification"]
+	path = books/the-hitchhikers-guide-to-logical-verification
+	url = git@github.com:shiroa-books/the-hitchhikers-guide-to-logical-verification.git
