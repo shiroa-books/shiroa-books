@@ -1,0 +1,6 @@
+[submodule "convertor/verso2shiroa"]
+	path = convertor/verso2shiroa
+	url = git@github.com:shiroa-books/verso2shiroa.git
+[submodule "books/functional-programming-in-lean"]
+	path = books/functional-programming-in-lean
+	url = git@github.com:shiroa-books/functional-programming-in-lean.git
